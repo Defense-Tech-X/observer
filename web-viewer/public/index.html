@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Observer Viewer</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1 class="brand">Observer</h1>
+    <div class="status-group">
+      <p class="status" id="frame-status">frame idle</p>
+      <p class="status" id="points-status">points idle</p>
+    </div>
+  </header>
+
+  <main class="stage">
+    <canvas id="frame-canvas" width="320" height="180"></canvas>
+    <canvas id="points-canvas" width="320" height="180"></canvas>
+  </main>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

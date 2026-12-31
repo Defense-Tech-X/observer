@@ -1,0 +1,7 @@
+services:
+  web-viewer:
+    build: .
+    container_name: observer-web-viewer
+    ports:
+      - "8788:80"
+    restart: unless-stopped
